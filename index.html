@@ -47,7 +47,6 @@
       font-family: "Songti TC", "Noto Serif TC", "PMingLiU", Georgia, "Times New Roman", serif;
     }
 
-    /* Subtle tactile paper texture for the letter card */
     .paper-surface {
       background-color: var(--ivory-50);
       background-image:
@@ -57,14 +56,12 @@
       color: var(--ink-900);
     }
 
-    /* Warm candlelight hero glow - subtle and organic */
     .hero-backdrop {
       background:
         radial-gradient(ellipse 80% 55% at 50% 0%, rgba(207, 166, 91, 0.16) 0%, rgba(35, 42, 99, 0.35) 45%, rgba(12, 17, 38, 0) 78%),
         linear-gradient(180deg, #161E44 0%, #0E142D 65%, #0C1126 100%);
     }
 
-    /* Subtle hairline dividers */
     .hairline-dark {
       border-color: rgba(251, 249, 244, 0.11);
     }
@@ -73,7 +70,6 @@
       border-color: rgba(229, 198, 135, 0.28);
     }
 
-    /* Film card hover lift */
     .film-card {
       background: linear-gradient(180deg, rgba(29, 37, 77, 0.72) 0%, rgba(19, 26, 56, 0.92) 100%);
       border: 1px solid rgba(251, 249, 244, 0.09);
@@ -96,7 +92,6 @@
       color: var(--navy-950);
     }
 
-    /* Phase navigation tabs */
     .phase-tab {
       position: relative;
       transition: color 0.2s ease, background-color 0.2s ease;
@@ -108,7 +103,6 @@
       border-color: rgba(229, 198, 135, 0.42);
     }
 
-    /* Thank-you list interactive row */
     .thanks-row {
       transition: background-color 0.2s ease, transform 0.2s ease;
     }
@@ -118,9 +112,8 @@
       transform: translateX(3px);
     }
 
-    /* Modal dim-lights transition */
     .theatre-overlay {
-      background-color: rgba(7, 10, 22, 0.86);
+      background-color: rgba(7, 10, 22, 0.88);
       backdrop-filter: blur(10px);
       transition: background-color 0.45s ease;
     }
@@ -134,14 +127,13 @@
     }
 
     .theatre-overlay.lights-off .theatre-chrome {
-      opacity: 0.22;
+      opacity: 0.2;
     }
 
     .theatre-overlay.lights-off .theatre-chrome:hover {
       opacity: 1;
     }
 
-    /* Floating heart animation */
     @keyframes floatHeart {
       0% {
         opacity: 1;
@@ -161,9 +153,9 @@
       position: absolute;
       pointer-events: none;
       animation: floatHeart 1.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      z-index: 30;
     }
 
-    /* Lottery slot pulse */
     @keyframes winnerReveal {
       0% { transform: scale(0.92); opacity: 0.5; }
       55% { transform: scale(1.04); opacity: 1; }
@@ -174,7 +166,6 @@
       animation: winnerReveal 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
     }
 
-    /* Custom range input for video scrubber */
     input[type="range"].cinema-range {
       -webkit-appearance: none;
       appearance: none;
@@ -194,7 +185,6 @@
       box-shadow: 0 0 0 3px rgba(229, 198, 135, 0.25);
     }
 
-    /* Hide scrollbar cleanly on horizontal strips */
     .no-scrollbar::-webkit-scrollbar {
       display: none;
     }
@@ -262,7 +252,7 @@
             </h1>
             <p class="mt-4 text-sm sm:text-base text-[#FBF9F4]/75 leading-relaxed">
               2026 年 12 月 24 日 平安夜 · 台北兄弟大飯店桂花廳。<br class="hidden sm:inline" />
-              完整收錄當晚 <strong class="text-[#E5C687] font-medium">11 支原創影片</strong>（總片長 35 分 20 秒），照節目表順序典藏。點一下就能進劇院重溫。
+              完整收錄當晚 <strong class="text-[#E5C687] font-medium">11 支原創影片</strong>（總片長 35 分 20 秒），照節目表順序典藏。點一下就能進劇院重溫原片與原聲。
             </p>
 
             <div class="mt-7 flex flex-wrap items-center gap-3">
@@ -289,7 +279,7 @@
             <p class="text-xs text-[#FBF9F4]/65 mt-1.5">台北兄弟大飯店 · 桂花廳</p>
             <div class="mt-3 pt-3 border-t hairline-dark flex items-center md:justify-end gap-4 text-xs text-[#FBF9F4]/75">
               <span>已看 <strong id="watchedCount" class="text-[#E5C687]">0</strong> / 11 支</span>
-              <span>暖心 <strong id="totalHeartsCount" class="text-[#E5C687]">128</strong></span>
+              <span>暖心 <strong id="totalHeartsCount" class="text-[#E5C687]">217</strong></span>
             </div>
           </div>
         </div>
@@ -307,31 +297,21 @@
           <div class="md:col-span-5 flex flex-col justify-between space-y-5 md:border-r md:border-[#232A63]/12 md:pr-8">
             <div>
               <div class="flex items-center gap-4">
-                <!-- Original Warm SVG Mascot Holding a Glowing Heart -->
                 <div class="w-20 h-20 rounded-2xl bg-[#232A63] flex items-center justify-center shrink-0 shadow-md">
                   <svg viewBox="0 0 120 120" class="w-16 h-16" aria-label="抱著愛心的雙和胸外暖心吉祥物">
-                    <!-- Soft halo -->
                     <circle cx="60" cy="60" r="52" fill="#2E377A" opacity="0.55"/>
-                    <!-- Santa Hat -->
                     <path d="M36 38 C42 15, 76 14, 86 35 Z" fill="#C84B4B"/>
                     <circle cx="88" cy="34" r="6" fill="#FBF9F4"/>
                     <rect x="33" y="34" width="52" height="9" rx="4.5" fill="#FBF9F4"/>
-                    <!-- Bear/Mascot Ears -->
                     <circle cx="38" cy="46" r="9" fill="#E8C699"/>
                     <circle cx="82" cy="46" r="9" fill="#E8C699"/>
-                    <!-- Head -->
                     <ellipse cx="60" cy="62" rx="26" ry="23" fill="#F2D7B3"/>
-                    <!-- Rosy Cheeks -->
                     <ellipse cx="44" cy="65" rx="4.5" ry="2.8" fill="#E07B7B" opacity="0.6"/>
                     <ellipse cx="76" cy="65" rx="4.5" ry="2.8" fill="#E07B7B" opacity="0.6"/>
-                    <!-- Happy Eyes -->
                     <path d="M47 58 Q50 54 53 58" stroke="#1A203A" stroke-width="2.6" fill="none" stroke-linecap="round"/>
                     <path d="M67 58 Q70 54 73 58" stroke="#1A203A" stroke-width="2.6" fill="none" stroke-linecap="round"/>
-                    <!-- Smile -->
                     <path d="M55 66 Q60 70 65 66" stroke="#1A203A" stroke-width="2.2" fill="none" stroke-linecap="round"/>
-                    <!-- Scrubs collar & body -->
                     <path d="M37 86 C37 78, 83 78, 83 86 L86 108 L34 108 Z" fill="#2D6A62"/>
-                    <!-- Glowing Heart Held in Hands -->
                     <path d="M60 102 C60 102 44 92 44 82 C44 76 49 73 54 75 C57 76 59 79 60 81 C61 79 63 76 66 75 C71 73 76 76 76 82 C76 92 60 102 60 102 Z" fill="#D85353"/>
                     <circle cx="43" cy="87" r="6" fill="#F2D7B3"/>
                     <circle cx="77" cy="87" r="6" fill="#F2D7B3"/>
@@ -351,7 +331,7 @@
 
             <div class="pt-4 border-t border-[#232A63]/12 flex items-center justify-between">
               <p class="font-serif-tc text-sm font-semibold text-[#232A63]">雙和醫院胸腔外科　敬上</p>
-              <button onclick="sendQuickHeart(this)"
+              <button onclick="sendQuickHeart()"
                 class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#232A63]/8 hover:bg-[#B94444]/15 text-xs font-medium text-[#232A63] hover:text-[#B94444] transition">
                 ❤️ 送出暖心
               </button>
@@ -363,9 +343,7 @@
             <div class="flex items-center justify-between mb-3">
               <p class="text-xs tracking-[0.16em] text-[#A8803B] uppercase font-semibold">影片裡想說的謝謝 · 點擊直接進場播放</p>
             </div>
-            <ul id="thanksList" class="divide-y divide-[#232A63]/10">
-              <!-- Populated by JS so it stays synced with the 11-film manifest -->
-            </ul>
+            <ul id="thanksList" class="divide-y divide-[#232A63]/10"></ul>
           </div>
         </div>
       </section>
@@ -400,17 +378,13 @@
         </div>
 
         <!-- Responsive Film Grid -->
-        <ol id="filmsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-          <!-- Rendered by JS -->
-        </ol>
+        <ol id="filmsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></ol>
 
-        <!-- Seamless Integration Note for Technical Comparison -->
+        <!-- Seamless Integration Note -->
         <div class="rounded-2xl bg-[#131A38]/80 border hairline-dark p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div class="text-xs sm:text-sm text-[#FBF9F4]/75 leading-relaxed">
-            <strong class="text-[#E5C687]">技術無痛升級說明：</strong>
-            此 Demo 內建動態劇院預覽畫面以展示操作體驗；實際部署到主任的伺服器時，只需將播放器的來源直接對應原本的
-            <code class="px-1.5 py-0.5 rounded bg-[#0C1126] text-[#E5C687] text-xs">/api/film/night-XX.mp4</code> 與
-            <code class="px-1.5 py-0.5 rounded bg-[#0C1126] text-[#E5C687] text-xs">/posters/night-XX.jpg</code>，即可保留原影片串流並享有全套劇院體驗。
+            <strong class="text-[#E5C687]">原片串流整合：</strong>
+            劇院放映室預設直接串流原站影片與封面（<code class="px-1.5 py-0.5 rounded bg-[#0C1126] text-[#E5C687] text-xs">party.e-bottle.org/api/film/night-XX.mp4</code>）；若原伺服器暫時離線或限制跨站讀取，會自動切換成「備援劇院預覽＋平安夜音樂盒配樂」。
           </div>
           <button onclick="switchPhase('live')"
             class="shrink-0 px-4 py-2 rounded-full border hairline-gold text-xs font-medium text-[#E5C687] hover:bg-[#E5C687] hover:text-[#0C1126] transition">
@@ -436,7 +410,6 @@
       </span>
     </div>
 
-    <!-- Live Sub-Grid: Lottery + Blessing Wall -->
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
 
       <!-- Left (7 cols): High-Drama Live Lottery Stage -->
@@ -455,7 +428,6 @@
           </select>
         </div>
 
-        <!-- Stage Display -->
         <div class="relative rounded-2xl bg-[#0C1126] border hairline-dark px-6 py-10 text-center overflow-hidden">
           <canvas id="confettiCanvas" class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
           <p id="lotteryPrizeLabel" class="relative z-10 text-xs tracking-[0.16em] text-[#E5C687]/80 uppercase">準備抽出：主任神秘加碼大獎</p>
@@ -479,7 +451,6 @@
           <p class="text-xs text-[#FBF9F4]/60">剩餘候選：<span id="poolCount" class="text-[#E5C687] font-medium">12</span> 位</p>
         </div>
 
-        <!-- Winner History -->
         <div class="border-t hairline-dark pt-4">
           <p class="text-xs text-[#FBF9F4]/60 mb-2.5">已抽出幸運得主</p>
           <div id="winnerHistory" class="flex flex-wrap gap-2 min-h-[2rem]">
@@ -495,12 +466,8 @@
           <h3 class="font-serif-tc text-xl font-semibold mt-0.5">平安夜即時祝福牆</h3>
         </div>
 
-        <!-- Blessing Feed -->
-        <div id="blessingFeed" class="space-y-2.5 max-h-72 overflow-y-auto pr-1">
-          <!-- Populated by JS -->
-        </div>
+        <div id="blessingFeed" class="space-y-2.5 max-h-72 overflow-y-auto pr-1"></div>
 
-        <!-- Quick Post Form -->
         <form onsubmit="postBlessing(event)" class="space-y-2.5 pt-3 border-t hairline-dark">
           <div class="flex gap-2">
             <input id="wishName" type="text" maxlength="16" placeholder="你的名字／暱稱（例：刀房小天使）" required
@@ -528,9 +495,7 @@
         <span id="quizProgressBadge" class="text-xs text-[#E5C687] font-medium">第 1 / 3 題</span>
       </div>
 
-      <div id="quizContainer" class="max-w-2xl">
-        <!-- Rendered by JS -->
-      </div>
+      <div id="quizContainer" class="max-w-2xl"></div>
     </section>
   </div>
 
@@ -545,7 +510,6 @@
     </div>
 
     <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
-      <!-- RSVP Form -->
       <form id="rsvpForm" onsubmit="submitRsvp(event)" class="md:col-span-7 rounded-3xl bg-[#131A38] border hairline-dark p-6 sm:p-7 space-y-4">
         <h3 class="font-serif-tc text-lg font-semibold text-[#FBF9F4]">填寫出席資訊</h3>
 
@@ -602,7 +566,6 @@
         </button>
       </form>
 
-      <!-- Live Generated Pass Preview -->
       <div class="md:col-span-5 paper-surface rounded-3xl p-6 border border-[#E5DEC9] shadow-xl">
         <div class="flex items-center justify-between border-b border-dashed border-[#232A63]/25 pb-4">
           <div>
@@ -635,7 +598,6 @@
           <div id="passStatus" class="text-xs text-[#255748] font-medium leading-relaxed">
             現場出示此條碼即可快速報到並自動投入抽獎箱。
           </div>
-          <!-- Deterministic Decorative Ticket QR SVG -->
           <svg viewBox="0 0 64 64" class="w-16 h-16 shrink-0 rounded-lg bg-white p-1.5 border border-[#232A63]/15" aria-label="入場報到條碼">
             <rect x="4" y="4" width="18" height="18" fill="none" stroke="#1A203A" stroke-width="4"/>
             <rect x="10" y="10" width="6" height="6" fill="#1A203A"/>
@@ -658,12 +620,12 @@
   </div>
 
   <!-- ===================================================================== -->
-  <!-- THEATRE MODAL (Immersive Film Screening Room)                         -->
+  <!-- THEATRE MODAL (Real Video Streaming + Smart Fallback Cinema Room)     -->
   <!-- ===================================================================== -->
-  <div id="theatreModal" class="hidden fixed inset-0 z-50 theatre-overlay flex items-center justify-center p-3 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="theatreTitle">
-    <div class="w-full max-w-4xl flex flex-col gap-4 max-h-full overflow-y-auto no-scrollbar">
+  <div id="theatreModal" class="hidden fixed inset-0 z-50 theatre-overlay overflow-y-auto p-3 sm:p-6 flex items-start sm:items-center justify-center" role="dialog" aria-modal="true" aria-labelledby="theatreTitle">
+    <div class="w-full max-w-4xl my-auto flex flex-col gap-3.5 py-2">
 
-      <!-- Top Theatre Chrome -->
+      <!-- Top Theatre Chrome (never clipped on small laptop heights) -->
       <div class="theatre-chrome flex items-center justify-between gap-3">
         <div class="min-w-0">
           <p id="theatreMeta" class="text-xs tracking-[0.16em] text-[#E5C687] uppercase">FILM 01 / 11 · 1 分 07 秒</p>
@@ -683,63 +645,87 @@
 
       <!-- Cinema Screen Container (16:9) -->
       <div id="screenWrapper" class="relative w-full aspect-video rounded-2xl overflow-hidden bg-[#060914] border hairline-gold shadow-2xl shadow-black">
-        <canvas id="cinemaCanvas" width="960" height="540" class="w-full h-full block"></canvas>
 
-        <!-- Center Big Play Overlay when paused -->
-        <button id="bigPlayOverlay" onclick="togglePlayback()"
-          class="hidden absolute inset-0 flex items-center justify-center bg-black/35 transition">
-          <span class="w-16 h-16 rounded-full bg-[#E5C687]/95 text-[#0C1126] flex items-center justify-center shadow-xl">
-            <svg class="w-7 h-7 fill-current ml-1" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-          </span>
-        </button>
+        <!-- Real Original Video Stream (Primary Mode) -->
+        <video id="realVideo" controls playsinline preload="metadata" referrerpolicy="no-referrer"
+          class="w-full h-full object-contain bg-black block"></video>
 
-        <!-- Subtitle / Story Ribbon -->
-        <div id="cinemaSubtitle" class="absolute bottom-14 inset-x-4 sm:inset-x-10 text-center pointer-events-none">
-          <span class="inline-block px-4 py-1.5 rounded-lg bg-black/68 text-xs sm:text-sm text-[#FBF9F4] leading-relaxed backdrop-blur-sm">
-          </span>
+        <!-- Loading indicator while remote MP4 buffers -->
+        <div id="videoLoadingBadge" class="hidden absolute top-3 left-3 px-3 py-1 rounded-full bg-black/70 border hairline-gold text-xs text-[#E5C687] pointer-events-none">
+          ⏳ 正在載入原片與聲音⋯
         </div>
 
-        <!-- Bottom Player Controls -->
-        <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/90 via-black/55 to-transparent px-4 pt-6 pb-3 flex flex-col gap-2">
-          <div class="flex items-center gap-3">
-            <span id="timeCurrent" class="text-xs font-mono tabular-nums text-[#FBF9F4]/85 w-10">0:00</span>
-            <input id="cinemaScrubber" type="range" min="0" max="100" value="0" oninput="scrubCinema(this.value)"
-              class="cinema-range flex-1" aria-label="影片進度" />
-            <span id="timeTotal" class="text-xs font-mono tabular-nums text-[#FBF9F4]/70 w-10 text-right">1:07</span>
+        <!-- Fallback Simulated Canvas Stage (shown only if remote video fails or user toggles preview) -->
+        <div id="fallbackStage" class="hidden absolute inset-0">
+          <canvas id="cinemaCanvas" width="960" height="540" class="w-full h-full block"></canvas>
+
+          <button id="bigPlayOverlay" onclick="toggleFallbackPlayback()"
+            class="hidden absolute inset-0 flex items-center justify-center bg-black/35 transition">
+            <span class="w-16 h-16 rounded-full bg-[#E5C687]/95 text-[#0C1126] flex items-center justify-center shadow-xl">
+              <svg class="w-7 h-7 fill-current ml-1" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </span>
+          </button>
+
+          <div id="cinemaSubtitle" class="absolute bottom-14 inset-x-4 sm:inset-x-10 text-center pointer-events-none">
+            <span class="inline-block px-4 py-1.5 rounded-lg bg-black/68 text-xs sm:text-sm text-[#FBF9F4] leading-relaxed backdrop-blur-sm"></span>
           </div>
-          <div class="flex items-center justify-between gap-2 text-xs">
-            <div class="flex items-center gap-2">
-              <button id="playPauseBtn" onclick="togglePlayback()"
-                class="px-3 py-1 rounded-full bg-[#E5C687] text-[#0C1126] font-semibold hover:bg-[#F0D89C] transition">
-                ⏸ 暫停
-              </button>
-              <button onclick="prevFilm()" class="px-2.5 py-1 rounded-full bg-white/10 hover:bg-white/20 text-[#FBF9F4] transition">⏮ 上一支</button>
-              <button onclick="nextFilm()" class="px-2.5 py-1 rounded-full bg-white/10 hover:bg-white/20 text-[#FBF9F4] transition">下一支 ⏭</button>
-            </div>
+
+          <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/90 via-black/55 to-transparent px-4 pt-6 pb-3 flex flex-col gap-2">
             <div class="flex items-center gap-3">
-              <label class="hidden sm:inline-flex items-center gap-1.5 text-[#FBF9F4]/80 cursor-pointer">
-                <input id="autoNextToggle" type="checkbox" checked class="accent-[#E5C687]" />
-                自動連播
-              </label>
-              <button onclick="spawnTheatreHeart()"
-                class="px-3 py-1 rounded-full bg-[#B94444]/85 hover:bg-[#C84B4B] text-white font-medium transition">
-                ❤️ 拍手 (<span id="theatreHeartCount">0</span>)
+              <span id="timeCurrent" class="text-xs font-mono tabular-nums text-[#FBF9F4]/85 w-10">0:00</span>
+              <input id="cinemaScrubber" type="range" min="0" max="100" value="0" oninput="scrubCinema(this.value)"
+                class="cinema-range flex-1" aria-label="影片進度" />
+              <span id="timeTotal" class="text-xs font-mono tabular-nums text-[#FBF9F4]/70 w-10 text-right">1:07</span>
+            </div>
+            <div class="flex items-center justify-between gap-2 text-xs">
+              <div class="flex items-center gap-2">
+                <button id="playPauseBtn" onclick="toggleFallbackPlayback()"
+                  class="px-3 py-1 rounded-full bg-[#E5C687] text-[#0C1126] font-semibold hover:bg-[#F0D89C] transition">
+                  ⏸ 暫停
+                </button>
+                <button id="musicBoxBtn" onclick="toggleMusicBox()"
+                  class="px-3 py-1 rounded-full bg-white/10 hover:bg-white/20 text-[#E5C687] transition">
+                  🔊 音樂盒配樂：關
+                </button>
+              </div>
+              <button onclick="retryRealVideo()" class="px-3 py-1 rounded-full border hairline-gold text-[#E5C687] hover:bg-[#E5C687] hover:text-[#0C1126] transition">
+                🔄 重試原片串流
               </button>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Bottom Info Bar: Dedicated Thank-You Quote + Share -->
-      <div class="theatre-chrome rounded-2xl bg-[#131A38]/90 border hairline-dark px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-        <div class="min-w-0">
-          <p id="theatreQuote" class="text-sm text-[#FBF9F4]/90 leading-relaxed"></p>
-          <p id="theatreSourceHint" class="text-xs text-[#FBF9F4]/50 mt-1"></p>
+      <!-- Unified Theatre Control Bar (Cleanly below video, never colliding with native controls) -->
+      <div class="theatre-chrome rounded-2xl bg-[#131A38]/92 border hairline-dark px-4 sm:px-5 py-3 flex flex-wrap items-center justify-between gap-3 text-xs">
+        <div class="flex flex-wrap items-center gap-2">
+          <button onclick="prevFilm()" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-[#FBF9F4] transition">⏮ 上一支</button>
+          <button onclick="nextFilm()" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-[#FBF9F4] transition">下一支 ⏭</button>
+          <label class="inline-flex items-center gap-1.5 text-[#FBF9F4]/80 cursor-pointer ml-1">
+            <input id="autoNextToggle" type="checkbox" checked class="accent-[#E5C687]" />
+            播完自動連播
+          </label>
         </div>
-        <button id="copyLinkBtn" onclick="copyFilmShareLink()"
-          class="shrink-0 px-3.5 py-2 rounded-full border hairline-gold text-xs text-[#E5C687] hover:bg-[#E5C687] hover:text-[#0C1126] transition">
-          🔗 複製單片連結
-        </button>
+        <div class="flex flex-wrap items-center gap-2">
+          <button onclick="spawnTheatreHeart()"
+            class="px-3.5 py-1.5 rounded-full bg-[#B94444]/90 hover:bg-[#C84B4B] text-white font-medium transition">
+            ❤️ 拍手 (<span id="theatreHeartCount">0</span>)
+          </button>
+          <button id="copyLinkBtn" onclick="copyFilmShareLink()"
+            class="px-3 py-1.5 rounded-full border hairline-gold text-[#E5C687] hover:bg-[#E5C687] hover:text-[#0C1126] transition">
+            🔗 複製單片連結
+          </button>
+          <a id="openOriginalFilmLink" href="https://party.e-bottle.org/" target="_blank" rel="noopener noreferrer"
+            class="px-3 py-1.5 rounded-full border hairline-dark text-[#FBF9F4]/75 hover:text-[#FBF9F4] transition">
+            ↗ 原站開啟
+          </a>
+        </div>
+      </div>
+
+      <!-- Dedicated Thank-You Quote Bar -->
+      <div class="theatre-chrome rounded-2xl bg-[#131A38]/85 border hairline-dark px-5 py-3.5">
+        <p id="theatreQuote" class="text-sm text-[#FBF9F4]/92 leading-relaxed"></p>
+        <p id="theatreSourceHint" class="text-xs text-[#FBF9F4]/55 mt-1"></p>
       </div>
     </div>
   </div>
@@ -747,8 +733,8 @@
   <!-- ===================================================================== -->
   <!-- SOUVENIR KEEPSAKE CARD GENERATOR MODAL                                -->
   <!-- ===================================================================== -->
-  <div id="ticketModal" class="hidden fixed inset-0 z-50 theatre-overlay flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="ticketModalTitle">
-    <div class="w-full max-w-2xl rounded-3xl bg-[#131A38] border hairline-gold p-6 sm:p-7 space-y-5 max-h-[92vh] overflow-y-auto">
+  <div id="ticketModal" class="hidden fixed inset-0 z-50 theatre-overlay overflow-y-auto flex items-start sm:items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="ticketModalTitle">
+    <div class="w-full max-w-2xl my-auto rounded-3xl bg-[#131A38] border hairline-gold p-6 sm:p-7 space-y-5">
       <div class="flex items-center justify-between">
         <div>
           <p class="text-xs tracking-[0.16em] text-[#E5C687] uppercase">Digital Keepsake</p>
@@ -796,6 +782,8 @@
   </div>
 
   <script>
+    const ORIGIN_HOST = 'https://party.e-bottle.org';
+
     // =========================================================================
     // 1. FAITHFUL 11-FILM MANIFEST (Exact order, IDs, durations & quotes)
     // =========================================================================
@@ -1033,115 +1021,63 @@
       }
     ];
 
-    // Order of thank-you cards exactly matching original HTML
     const THANKS_ORDER_IDS = ['film-08', 'film-04', 'film-07', 'film-06', 'film-09', 'film-03'];
 
     const state = {
       currentFilter: 'all',
       watchedIds: new Set(),
       activeFilmIdx: 0,
-      isPlaying: false,
-      playProgress: 0, // seconds
+      usingFallback: false,
+      isPlayingFallback: false,
+      playProgress: 0,
       lightsOff: false,
       snowEnabled: true,
       rafId: null,
-      lastFrameTime: 0
+      lastFrameTime: 0,
+      musicBoxOn: false,
+      audioCtx: null,
+      musicTimer: null
     };
 
     // =========================================================================
-    // 2. BESPOKE SVG POSTER GENERATOR (Unique editorial artwork per film)
+    // 2. BESPOKE SVG POSTER GENERATOR (Crisp art layer under real poster)
     // =========================================================================
     function createPosterSvg(film) {
       const [c1, c2, acc] = film.palette;
       let art = '';
       switch (film.motif) {
         case 'pulse':
-          art = `
-            <path d="M0 110 H75 L92 78 L112 138 L130 62 L148 124 L162 110 H320" stroke="${acc}" stroke-width="2.5" fill="none" opacity="0.9"/>
-            <circle cx="130" cy="62" r="5" fill="${acc}"/>
-          `;
+          art = `<path d="M0 110 H75 L92 78 L112 138 L130 62 L148 124 L162 110 H320" stroke="${acc}" stroke-width="2.5" fill="none" opacity="0.9"/><circle cx="130" cy="62" r="5" fill="${acc}"/>`;
           break;
         case 'nightshift':
-          art = `
-            <circle cx="255" cy="46" r="18" fill="${acc}" opacity="0.85"/>
-            <circle cx="263" cy="42" r="16" fill="${c1}"/>
-            <rect x="42" y="96" width="54" height="68" rx="4" fill="#FBF9F4" opacity="0.12"/>
-            <rect x="52" y="108" width="14" height="16" fill="${acc}" opacity="0.85"/>
-            <rect x="72" y="108" width="14" height="16" fill="${acc}" opacity="0.45"/>
-            <rect x="52" y="132" width="14" height="16" fill="${acc}" opacity="0.5"/>
-          `;
+          art = `<circle cx="255" cy="46" r="18" fill="${acc}" opacity="0.85"/><circle cx="263" cy="42" r="16" fill="${c1}"/><rect x="42" y="96" width="54" height="68" rx="4" fill="#FBF9F4" opacity="0.12"/><rect x="52" y="108" width="14" height="16" fill="${acc}" opacity="0.85"/><rect x="72" y="108" width="14" height="16" fill="${acc}" opacity="0.45"/><rect x="52" y="132" width="14" height="16" fill="${acc}" opacity="0.5"/>`;
           break;
         case 'lantern':
-          art = `
-            <circle cx="160" cy="95" r="46" fill="${acc}" opacity="0.16"/>
-            <circle cx="160" cy="95" r="24" fill="${acc}" opacity="0.32"/>
-            <rect x="148" y="76" width="24" height="36" rx="10" fill="${acc}" opacity="0.92"/>
-            <line x1="160" y1="30" x2="160" y2="76" stroke="${acc}" stroke-width="2" opacity="0.7"/>
-          `;
+          art = `<circle cx="160" cy="95" r="46" fill="${acc}" opacity="0.16"/><circle cx="160" cy="95" r="24" fill="${acc}" opacity="0.32"/><rect x="148" y="76" width="24" height="36" rx="10" fill="${acc}" opacity="0.92"/><line x1="160" y1="30" x2="160" y2="76" stroke="${acc}" stroke-width="2" opacity="0.7"/>`;
           break;
         case 'scope':
-          art = `
-            <circle cx="160" cy="92" r="42" stroke="${acc}" stroke-width="2" fill="none" opacity="0.5"/>
-            <circle cx="160" cy="92" r="24" stroke="${acc}" stroke-width="1.5" stroke-dasharray="4 4" fill="none" opacity="0.8"/>
-            <path d="M148 92 H172 M160 80 V104" stroke="${acc}" stroke-width="2.2"/>
-          `;
+          art = `<circle cx="160" cy="92" r="42" stroke="${acc}" stroke-width="2" fill="none" opacity="0.5"/><circle cx="160" cy="92" r="24" stroke="${acc}" stroke-width="1.5" stroke-dasharray="4 4" fill="none" opacity="0.8"/><path d="M148 92 H172 M160 80 V104" stroke="${acc}" stroke-width="2.2"/>`;
           break;
         case 'bento':
-          art = `
-            <rect x="108" y="88" width="104" height="58" rx="10" stroke="${acc}" stroke-width="2.2" fill="#0C1126" fill-opacity="0.35"/>
-            <line x1="158" y1="88" x2="158" y2="146" stroke="${acc}" stroke-width="1.5" opacity="0.6"/>
-            <path d="M132 76 Q137 64 132 52 M158 74 Q163 62 158 50 M184 76 Q189 64 184 52" stroke="${acc}" stroke-width="2" fill="none" opacity="0.75" stroke-linecap="round"/>
-          `;
+          art = `<rect x="108" y="88" width="104" height="58" rx="10" stroke="${acc}" stroke-width="2.2" fill="#0C1126" fill-opacity="0.35"/><line x1="158" y1="88" x2="158" y2="146" stroke="${acc}" stroke-width="1.5" opacity="0.6"/><path d="M132 76 Q137 64 132 52 M158 74 Q163 62 158 50 M184 76 Q189 64 184 52" stroke="${acc}" stroke-width="2" fill="none" opacity="0.75" stroke-linecap="round"/>`;
           break;
         case 'orlamp':
-          art = `
-            <path d="M120 50 Q160 36 200 50 L190 66 H130 Z" fill="${acc}" opacity="0.9"/>
-            <polygon points="130,66 190,66 250,180 70,180" fill="${acc}" opacity="0.16"/>
-            <circle cx="145" cy="56" r="3" fill="#0C1126"/>
-            <circle cx="160" cy="56" r="3" fill="#0C1126"/>
-            <circle cx="175" cy="56" r="3" fill="#0C1126"/>
-          `;
+          art = `<path d="M120 50 Q160 36 200 50 L190 66 H130 Z" fill="${acc}" opacity="0.9"/><polygon points="130,66 190,66 250,180 70,180" fill="${acc}" opacity="0.16"/><circle cx="145" cy="56" r="3" fill="#0C1126"/><circle cx="160" cy="56" r="3" fill="#0C1126"/><circle cx="175" cy="56" r="3" fill="#0C1126"/>`;
           break;
         case 'home':
-          art = `
-            <path d="M112 104 L160 62 L208 104 V154 H112 Z" fill="#0C1126" fill-opacity="0.45" stroke="${acc}" stroke-width="2"/>
-            <rect x="147" y="108" width="26" height="26" rx="3" fill="${acc}" opacity="0.88"/>
-            <line x1="160" y1="108" x2="160" y2="134" stroke="${c1}" stroke-width="2"/>
-            <line x1="147" y1="121" x2="173" y2="121" stroke="${c1}" stroke-width="2"/>
-          `;
+          art = `<path d="M112 104 L160 62 L208 104 V154 H112 Z" fill="#0C1126" fill-opacity="0.45" stroke="${acc}" stroke-width="2"/><rect x="147" y="108" width="26" height="26" rx="3" fill="${acc}" opacity="0.88"/><line x1="160" y1="108" x2="160" y2="134" stroke="${c1}" stroke-width="2"/><line x1="147" y1="121" x2="173" y2="121" stroke="${c1}" stroke-width="2"/>`;
           break;
         case 'taipei':
-          art = `
-            <path d="M150 165 L154 78 L160 44 L166 78 L170 165 Z" fill="${acc}" opacity="0.85"/>
-            <rect x="78" y="118" width="26" height="52" fill="#FBF9F4" opacity="0.16"/>
-            <rect x="112" y="102" width="22" height="68" fill="#FBF9F4" opacity="0.22"/>
-            <rect x="188" y="110" width="28" height="60" fill="#FBF9F4" opacity="0.18"/>
-            <rect x="226" y="124" width="24" height="46" fill="#FBF9F4" opacity="0.14"/>
-          `;
+          art = `<path d="M150 165 L154 78 L160 44 L166 78 L170 165 Z" fill="${acc}" opacity="0.85"/><rect x="78" y="118" width="26" height="52" fill="#FBF9F4" opacity="0.16"/><rect x="112" y="102" width="22" height="68" fill="#FBF9F4" opacity="0.22"/><rect x="188" y="110" width="28" height="60" fill="#FBF9F4" opacity="0.18"/><rect x="226" y="124" width="24" height="46" fill="#FBF9F4" opacity="0.14"/>`;
           break;
         case 'cinema':
-          art = `
-            <rect x="86" y="54" width="148" height="84" rx="6" fill="none" stroke="${acc}" stroke-width="2" opacity="0.85"/>
-            <text x="160" y="92" text-anchor="middle" fill="${acc}" font-size="13" letter-spacing="3" font-family="serif">FEATURE FILM</text>
-            <text x="160" y="116" text-anchor="middle" fill="#FBF9F4" font-size="18" font-weight="600" font-family="serif">10 : 19</text>
-          `;
+          art = `<rect x="86" y="54" width="148" height="84" rx="6" fill="none" stroke="${acc}" stroke-width="2" opacity="0.85"/><text x="160" y="92" text-anchor="middle" fill="${acc}" font-size="13" letter-spacing="3" font-family="serif">FEATURE FILM</text><text x="160" y="116" text-anchor="middle" fill="#FBF9F4" font-size="18" font-weight="600" font-family="serif">10 : 19</text>`;
           break;
         case 'eve':
-          art = `
-            <polygon points="160,44 134,104 186,104" fill="${acc}" opacity="0.24"/>
-            <polygon points="160,68 124,132 196,132" fill="${acc}" opacity="0.34"/>
-            <circle cx="160" cy="40" r="5" fill="${acc}"/>
-            <circle cx="145" cy="96" r="2.5" fill="#FBF9F4"/>
-            <circle cx="174" cy="112" r="2.5" fill="#FBF9F4"/>
-            <circle cx="152" cy="122" r="2.5" fill="${acc}"/>
-          `;
+          art = `<polygon points="160,44 134,104 186,104" fill="${acc}" opacity="0.24"/><polygon points="160,68 124,132 196,132" fill="${acc}" opacity="0.34"/><circle cx="160" cy="40" r="5" fill="${acc}"/><circle cx="145" cy="96" r="2.5" fill="#FBF9F4"/><circle cx="174" cy="112" r="2.5" fill="#FBF9F4"/><circle cx="152" cy="122" r="2.5" fill="${acc}"/>`;
           break;
         case 'baseball':
-          art = `
-            <circle cx="160" cy="92" r="34" fill="#FBF9F4" fill-opacity="0.12" stroke="${acc}" stroke-width="2.2"/>
-            <path d="M138 68 Q152 92 138 116 M182 68 Q168 92 182 116" stroke="#D85353" stroke-width="2.5" stroke-dasharray="4 3" fill="none"/>
-            <text x="234" y="146" fill="${acc}" font-size="12" letter-spacing="2" opacity="0.85">STRIKE OUT</text>
-          `;
+          art = `<circle cx="160" cy="92" r="34" fill="#FBF9F4" fill-opacity="0.12" stroke="${acc}" stroke-width="2.2"/><path d="M138 68 Q152 92 138 116 M182 68 Q168 92 182 116" stroke="#D85353" stroke-width="2.5" stroke-dasharray="4 3" fill="none"/><text x="234" y="146" fill="${acc}" font-size="12" letter-spacing="2" opacity="0.85">STRIKE OUT</text>`;
           break;
       }
 
@@ -1152,17 +1088,15 @@
               <stop offset="0%" stop-color="${c1}"/>
               <stop offset="100%" stop-color="${c2}"/>
             </linearGradient>
-          </defs>
-          <rect width="320" height="180" fill="url(#bg-${film.id})"/>
-          <circle cx="280" cy="24" r="76" fill="${acc}" opacity="0.08"/>
-          ${art}
-          <rect y="128" width="320" height="52" fill="url(#fade-${film.id})" opacity="0.75"/>
-          <defs>
             <linearGradient id="fade-${film.id}" x1="0" y1="0" x2="0" y2="1">
               <stop offset="0%" stop-color="#0C1126" stop-opacity="0"/>
               <stop offset="100%" stop-color="#0C1126" stop-opacity="0.95"/>
             </linearGradient>
           </defs>
+          <rect width="320" height="180" fill="url(#bg-${film.id})"/>
+          <circle cx="280" cy="24" r="76" fill="${acc}" opacity="0.08"/>
+          ${art}
+          <rect y="128" width="320" height="52" fill="url(#fade-${film.id})" opacity="0.75"/>
         </svg>
       `;
     }
@@ -1198,17 +1132,22 @@
 
       grid.innerHTML = filtered.map(({ f, idx }) => {
         const isWatched = state.watchedIds.has(f.id);
+        const posterUrl = `${ORIGIN_HOST}/posters/${f.code}.jpg`;
         return `
           <li id="${f.id}" class="film-card rounded-2xl overflow-hidden flex flex-col">
             <button onclick="openTheatre(${idx})" class="relative aspect-video w-full block text-left overflow-hidden focus:outline-none">
               ${createPosterSvg(f)}
+              <img src="${posterUrl}" alt="《${f.title}》封面縮圖" loading="lazy" referrerpolicy="no-referrer"
+                onerror="this.remove()"
+                class="absolute inset-0 w-full h-full object-cover" />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#0C1126]/75 via-transparent to-[#0C1126]/30 pointer-events-none"></div>
               <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-[#0C1126]/75 backdrop-blur-sm border hairline-dark text-xs font-mono text-[#E5C687]">
                 ${f.order}
               </span>
               <span class="absolute top-3 right-3 px-2.5 py-0.5 rounded-full bg-[#0C1126]/75 backdrop-blur-sm text-xs text-[#FBF9F4]/90">
                 ${f.durationText}
               </span>
-              ${isWatched ? `<span class="absolute bottom-3 left-3 px-2 py-0.5 rounded bg-[#255748]/90 text-[12px] text-[#E6F7F0]">✓ 已重溫</span>` : ''}
+              ${isWatched ? `<span class="absolute bottom-3 left-3 px-2 py-0.5 rounded bg-[#255748]/90 text-xs text-[#E6F7F0]">✓ 已重溫</span>` : ''}
               <span class="play-ring absolute inset-0 m-auto w-12 h-12 rounded-full bg-[#0C1126]/75 border hairline-gold text-[#E5C687] flex items-center justify-center backdrop-blur-sm">
                 <svg class="w-5 h-5 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
               </span>
@@ -1261,8 +1200,8 @@
       showToast(`已送出一顆暖心給《${FILMS[idx].title}》❤️`);
     }
 
-    function sendQuickHeart(btn) {
-      FILMS[9].hearts += 1; // 《今年的平安夜》
+    function sendQuickHeart() {
+      FILMS[9].hearts += 1;
       updateHeroStats();
       showToast('已把聖誕祝福送給雙和胸腔外科團隊 ❤️');
     }
@@ -1274,7 +1213,7 @@
     }
 
     // =========================================================================
-    // 4. IMMERSIVE THEATRE PLAYER (Canvas Cinema Simulation + Controls)
+    // 4. REAL VIDEO STREAMING THEATRE + AUTOMATIC FALLBACK + MUSIC BOX
     // =========================================================================
     function formatTime(sec) {
       const s = Math.max(0, Math.floor(sec));
@@ -1285,36 +1224,123 @@
 
     function openTheatre(idx) {
       state.activeFilmIdx = idx;
-      state.playProgress = 0;
-      state.isPlaying = true;
       const film = FILMS[idx];
       state.watchedIds.add(film.id);
       renderFilmsGrid();
 
+      stopFallbackStage();
+
       document.getElementById('theatreMeta').textContent = `FILM ${film.order} / 11 · ${film.durationText} · ${film.categoryLabel}`;
       document.getElementById('theatreTitle').textContent = `《${film.title}》`;
-      document.getElementById('timeTotal').textContent = formatTime(film.seconds);
-      document.getElementById('cinemaScrubber').max = film.seconds;
-      document.getElementById('cinemaScrubber').value = 0;
       document.getElementById('theatreHeartCount').textContent = film.hearts;
       document.getElementById('theatreQuote').textContent = film.thanksText
         ? `💌 影片想說的謝謝：「${film.thanksText}」`
         : `🎬 節目簡介：${film.tagline}`;
-      document.getElementById('theatreSourceHint').textContent = `正式上線來源對應：/api/film/${film.code}.mp4（${film.res}）`;
+      document.getElementById('openOriginalFilmLink').href = `${ORIGIN_HOST}/#${film.id}`;
 
-      document.getElementById('playPauseBtn').textContent = '⏸ 暫停';
-      document.getElementById('bigPlayOverlay').classList.add('hidden');
       document.getElementById('theatreModal').classList.remove('hidden');
       document.body.style.overflow = 'hidden';
+
+      loadRealVideo(film);
+    }
+
+    function loadRealVideo(film) {
+      const video = document.getElementById('realVideo');
+      const fallback = document.getElementById('fallbackStage');
+      const loading = document.getElementById('videoLoadingBadge');
+      const videoUrl = `${ORIGIN_HOST}/api/film/${film.code}.mp4`;
+      const posterUrl = `${ORIGIN_HOST}/posters/${film.code}.jpg`;
+
+      state.usingFallback = false;
+      fallback.classList.add('hidden');
+      video.classList.remove('hidden');
+      loading.classList.remove('hidden');
+      document.getElementById('theatreSourceHint').textContent = `正在串流原片：${videoUrl}（含原版影片與聲音）`;
+
+      video.onerror = null;
+      video.oncanplay = null;
+      video.onplaying = null;
+      video.onended = null;
+
+      video.poster = posterUrl;
+      video.src = videoUrl;
+      video.load();
+
+      video.oncanplay = () => {
+        loading.classList.add('hidden');
+      };
+
+      video.onplaying = () => {
+        loading.classList.add('hidden');
+        document.getElementById('theatreSourceHint').textContent = `▶ 正在播放原版高畫質影片（${film.res} · 原聲串流）`;
+      };
+
+      video.onended = () => {
+        if (document.getElementById('autoNextToggle').checked && state.activeFilmIdx < FILMS.length - 1) {
+          openTheatre(state.activeFilmIdx + 1);
+        }
+      };
+
+      video.onerror = () => {
+        loading.classList.add('hidden');
+        activateFallbackStage(film);
+      };
+
+      const playPromise = video.play();
+      if (playPromise && typeof playPromise.catch === 'function') {
+        playPromise.catch(() => {
+          loading.classList.add('hidden');
+        });
+      }
+    }
+
+    function retryRealVideo() {
+      stopFallbackStage();
+      loadRealVideo(FILMS[state.activeFilmIdx]);
+    }
+
+    function activateFallbackStage(film) {
+      const video = document.getElementById('realVideo');
+      video.onerror = null;
+      video.pause();
+      video.classList.add('hidden');
+
+      state.usingFallback = true;
+      state.playProgress = 0;
+      state.isPlayingFallback = true;
+
+      document.getElementById('fallbackStage').classList.remove('hidden');
+      document.getElementById('timeTotal').textContent = formatTime(film.seconds);
+      document.getElementById('cinemaScrubber').max = film.seconds;
+      document.getElementById('cinemaScrubber').value = 0;
+      document.getElementById('playPauseBtn').textContent = '⏸ 暫停';
+      document.getElementById('bigPlayOverlay').classList.add('hidden');
+      document.getElementById('theatreSourceHint').textContent =
+        '⚠ 目前無法直接跨站串流 party.e-bottle.org 原片，已自動切換為備援劇院預覽（可點「🔊 音樂盒配樂」或「↗ 原站開啟」觀看原片）。';
 
       state.lastFrameTime = performance.now();
       cancelAnimationFrame(state.rafId);
       state.rafId = requestAnimationFrame(cinemaLoop);
     }
 
-    function closeTheatre() {
-      state.isPlaying = false;
+    function stopFallbackStage() {
+      state.isPlayingFallback = false;
       cancelAnimationFrame(state.rafId);
+      stopMusicBox();
+    }
+
+    function closeTheatre() {
+      const video = document.getElementById('realVideo');
+      video.onerror = null;
+      video.oncanplay = null;
+      video.onplaying = null;
+      video.onended = null;
+      video.pause();
+      video.removeAttribute('src');
+      video.load();
+
+      stopFallbackStage();
+
       const modal = document.getElementById('theatreModal');
       modal.classList.add('hidden');
       modal.classList.remove('lights-off');
@@ -1323,11 +1349,11 @@
       document.body.style.overflow = '';
     }
 
-    function togglePlayback() {
-      state.isPlaying = !state.isPlaying;
-      document.getElementById('playPauseBtn').textContent = state.isPlaying ? '⏸ 暫停' : '▶ 播放';
-      document.getElementById('bigPlayOverlay').classList.toggle('hidden', state.isPlaying);
-      if (state.isPlaying) {
+    function toggleFallbackPlayback() {
+      state.isPlayingFallback = !state.isPlayingFallback;
+      document.getElementById('playPauseBtn').textContent = state.isPlayingFallback ? '⏸ 暫停' : '▶ 播放';
+      document.getElementById('bigPlayOverlay').classList.toggle('hidden', state.isPlayingFallback);
+      if (state.isPlayingFallback) {
         state.lastFrameTime = performance.now();
         state.rafId = requestAnimationFrame(cinemaLoop);
       }
@@ -1374,11 +1400,66 @@
 
     function copyFilmShareLink() {
       const film = FILMS[state.activeFilmIdx];
-      const url = `https://party.e-bottle.org/#${film.id}`;
+      const url = `${ORIGIN_HOST}/#${film.id}`;
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(url).catch(() => {});
       }
       showToast(`已複製《${film.title}》專屬連結：#${film.id}`);
+    }
+
+    // Gentle synthesized Christmas Eve Music Box (for fallback preview mode)
+    const SILENT_NIGHT_NOTES = [
+      392, 440, 392, 329.63,
+      392, 440, 392, 329.63,
+      587.33, 587.33, 493.88,
+      523.25, 523.25, 392
+    ];
+    let musicStep = 0;
+
+    function toggleMusicBox() {
+      if (state.musicBoxOn) {
+        stopMusicBox();
+      } else {
+        startMusicBox();
+      }
+    }
+
+    function startMusicBox() {
+      const AudioCtx = window.AudioContext || window.webkitAudioContext;
+      if (!AudioCtx) return;
+      if (!state.audioCtx) state.audioCtx = new AudioCtx();
+      if (state.audioCtx.state === 'suspended') state.audioCtx.resume();
+      state.musicBoxOn = true;
+      document.getElementById('musicBoxBtn').textContent = '🔊 音樂盒配樂：開';
+
+      function playNote() {
+        if (!state.musicBoxOn || !state.audioCtx) return;
+        const freq = SILENT_NIGHT_NOTES[musicStep % SILENT_NIGHT_NOTES.length];
+        musicStep++;
+        const now = state.audioCtx.currentTime;
+        const osc = state.audioCtx.createOscillator();
+        const gain = state.audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, now);
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.exponentialRampToValueAtTime(0.09, now + 0.04);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.72);
+        osc.connect(gain);
+        gain.connect(state.audioCtx.destination);
+        osc.start(now);
+        osc.stop(now + 0.75);
+      }
+
+      playNote();
+      state.musicTimer = setInterval(playNote, 680);
+    }
+
+    function stopMusicBox() {
+      state.musicBoxOn = false;
+      clearInterval(state.musicTimer);
+      state.musicTimer = null;
+      const btn = document.getElementById('musicBoxBtn');
+      if (btn) btn.textContent = '🔊 音樂盒配樂：關';
     }
 
     function cinemaLoop(now) {
@@ -1386,8 +1467,7 @@
       state.lastFrameTime = now;
       const film = FILMS[state.activeFilmIdx];
 
-      if (state.isPlaying) {
-        // Accelerate demo scrubber gently so user sees subtitle transitions smoothly
+      if (state.isPlayingFallback) {
         state.playProgress += dt * 4.5;
         if (state.playProgress >= film.seconds) {
           if (document.getElementById('autoNextToggle').checked && state.activeFilmIdx < FILMS.length - 1) {
@@ -1395,7 +1475,7 @@
             return;
           } else {
             state.playProgress = film.seconds;
-            state.isPlaying = false;
+            state.isPlayingFallback = false;
             document.getElementById('playPauseBtn').textContent = '▶ 重播';
             document.getElementById('bigPlayOverlay').classList.remove('hidden');
           }
@@ -1406,7 +1486,7 @@
       document.getElementById('timeCurrent').textContent = formatTime(state.playProgress);
       drawCinemaFrame(film, state.playProgress);
 
-      if (state.isPlaying) {
+      if (state.isPlayingFallback) {
         state.rafId = requestAnimationFrame(cinemaLoop);
       }
     }
@@ -1418,14 +1498,12 @@
       const h = canvas.height;
       const [c1, c2, acc] = film.palette;
 
-      // Animated cinema background gradient
       const grad = ctx.createLinearGradient(0, 0, w, h);
       grad.addColorStop(0, c1);
       grad.addColorStop(1, c2);
       ctx.fillStyle = grad;
       ctx.fillRect(0, 0, w, h);
 
-      // Gentle drifting bokeh lights
       for (let i = 0; i < 16; i++) {
         const bx = ((i * 97 + t * (8 + (i % 5) * 2)) % (w + 120)) - 60;
         const by = 70 + ((i * 63) % (h - 140)) + Math.sin(t * 0.6 + i) * 14;
@@ -1436,46 +1514,9 @@
         ctx.fill();
       }
 
-      // Film-specific subtle animated motif
-      ctx.save();
-      ctx.strokeStyle = acc;
-      ctx.fillStyle = acc;
-      if (film.motif === 'pulse') {
-        ctx.lineWidth = 3;
-        ctx.beginPath();
-        for (let x = 0; x < w; x += 4) {
-          const phase = (x - t * 90) % 240;
-          let y = h * 0.5;
-          if (Math.abs(phase - 120) < 12) y -= 62 * Math.sin(((phase - 108) / 24) * Math.PI);
-          else if (Math.abs(phase - 138) < 10) y += 36 * Math.sin(((phase - 128) / 20) * Math.PI);
-          if (x === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
-        }
-        ctx.stroke();
-      } else if (film.motif === 'orlamp') {
-        const sway = Math.sin(t * 0.5) * 18;
-        ctx.fillStyle = 'rgba(245, 228, 184, 0.14)';
-        ctx.beginPath();
-        ctx.moveTo(w / 2 - 70 + sway, 95);
-        ctx.lineTo(w / 2 + 70 + sway, 95);
-        ctx.lineTo(w / 2 + 260 + sway, h);
-        ctx.lineTo(w / 2 - 260 + sway, h);
-        ctx.closePath();
-        ctx.fill();
-      } else {
-        // Gentle golden cinema aperture rings
-        ctx.globalAlpha = 0.22;
-        ctx.lineWidth = 1.5;
-        ctx.beginPath();
-        ctx.arc(w / 2, h / 2 - 15, 115 + Math.sin(t * 0.8) * 8, 0, Math.PI * 2);
-        ctx.stroke();
-      }
-      ctx.restore();
-
-      // Letterbox cinematic framing bars
       ctx.fillStyle = 'rgba(5, 7, 16, 0.72)';
       ctx.fillRect(0, 0, w, 34);
 
-      // Center Title Card
       ctx.textAlign = 'center';
       ctx.fillStyle = acc;
       ctx.font = '500 15px -apple-system, sans-serif';
@@ -1485,11 +1526,10 @@
       ctx.font = '600 46px "Songti TC", "Noto Serif TC", Georgia, serif';
       ctx.fillText(`《${film.title}》`, w / 2, h / 2 + 2);
 
-      ctx.fillStyle = 'rgba(251, 249, 244, 0.62)';
+      ctx.fillStyle = 'rgba(251, 249, 244, 0.68)';
       ctx.font = '400 15px -apple-system, sans-serif';
-      ctx.fillText('Demo 劇院模擬畫面 · 正式上線自動串流原片 MP4', w / 2, h / 2 + 44);
+      ctx.fillText('無法直接跨站讀取原片 · 已啟用備援劇院預覽模式', w / 2, h / 2 + 44);
 
-      // Update synced subtitle based on playback ratio
       const ratio = film.seconds > 0 ? t / film.seconds : 0;
       const subIdx = Math.min(film.subtitles.length - 1, Math.floor(ratio * film.subtitles.length));
       document.querySelector('#cinemaSubtitle span').textContent = film.subtitles[subIdx];
@@ -1528,26 +1568,22 @@
       const favId = document.getElementById('cardFavFilm').value;
       const fav = FILMS.find(f => f.id === favId) || FILMS[0];
 
-      // Midnight Indigo Card Base
       const g = ctx.createLinearGradient(0, 0, w, h);
       g.addColorStop(0, '#18214A');
       g.addColorStop(1, '#0D132B');
       ctx.fillStyle = g;
       ctx.fillRect(0, 0, w, h);
 
-      // Subtle warm glow top-right
       const rg = ctx.createRadialGradient(w - 140, 80, 10, w - 140, 80, 320);
       rg.addColorStop(0, 'rgba(229, 198, 135, 0.22)');
       rg.addColorStop(1, 'rgba(229, 198, 135, 0)');
       ctx.fillStyle = rg;
       ctx.fillRect(0, 0, w, h);
 
-      // Gold inner frame
       ctx.strokeStyle = 'rgba(229, 198, 135, 0.45)';
       ctx.lineWidth = 2;
       ctx.strokeRect(24, 24, w - 48, h - 48);
 
-      // Ticket perforation divider
       ctx.save();
       ctx.setLineDash([7, 7]);
       ctx.strokeStyle = 'rgba(229, 198, 135, 0.35)';
@@ -1557,7 +1593,7 @@
       ctx.stroke();
       ctx.restore();
 
-      // Left Main Ticket Copy
+      ctx.textAlign = 'left';
       ctx.fillStyle = '#E5C687';
       ctx.font = '600 15px -apple-system, sans-serif';
       ctx.fillText('SHUANG-HO HOSPITAL · THORACIC SURGERY', 58, 76);
@@ -1570,7 +1606,6 @@
       ctx.font = '400 18px -apple-system, sans-serif';
       ctx.fillText('2026.12.24 平安夜  ·  台北兄弟大飯店桂花廳', 58, 178);
 
-      // Highlighted Favorite Film Box
       ctx.fillStyle = 'rgba(251, 249, 244, 0.06)';
       ctx.fillRect(58, 214, 540, 118);
       ctx.strokeStyle = 'rgba(229, 198, 135, 0.28)';
@@ -1589,14 +1624,12 @@
       const quoteLine = (fav.thanksText || fav.tagline).slice(0, 32);
       ctx.fillText(quoteLine, 80, 314);
 
-      // Signer Footer
       ctx.fillStyle = 'rgba(251, 249, 244, 0.6)';
       ctx.font = '400 15px -apple-system, sans-serif';
       ctx.fillText(`典藏人：${signer}`, 58, 396);
       ctx.fillStyle = '#E5C687';
       ctx.fillText('Merry Christmas & Happy 2027', 350, 396);
 
-      // Right Stub
       ctx.textAlign = 'center';
       ctx.fillStyle = '#E5C687';
       ctx.font = '600 14px -apple-system, sans-serif';
@@ -1676,7 +1709,6 @@
       showToast('祝福已即時送上大螢幕！✨');
     }
 
-    // Live Lottery Logic
     const DEFAULT_CANDIDATES = [
       '陳醫師 · 胸外', '林護理師 · 開刀房', '張學長 · 總醫師', '王專師 · 病房',
       '黃醫師 · 胸外', '李護理師 · ICU', '吳夥伴 · 麻醉科', '蔡學妹 · 住院醫師',
@@ -1794,7 +1826,6 @@
       anim();
     }
 
-    // Trivia Mini-Game
     const QUIZ = [
       {
         q: '在 2026 雙和胸外忘年會的 11 支影片中，片長最長（10 分 19 秒）的壓軸大作是哪一支？',
@@ -1947,7 +1978,6 @@
       return str.replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
     }
 
-    // Gentle Christmas Eve Snowfall
     const snowCanvas = document.getElementById('snowCanvas');
     const snowCtx = snowCanvas.getContext('2d');
     let flakes = [];
@@ -1988,7 +2018,6 @@
       document.getElementById('snowStateText').textContent = state.snowEnabled ? '開' : '關';
     }
 
-    // Escape key closes modals
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
         if (!document.getElementById('theatreModal').classList.contains('hidden')) closeTheatre();
@@ -1998,7 +2027,6 @@
 
     window.addEventListener('resize', initSnow);
 
-    // Boot
     renderThanksList();
     renderFilmsGrid();
     renderBlessings();
